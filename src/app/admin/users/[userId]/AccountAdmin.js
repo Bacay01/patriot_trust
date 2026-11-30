@@ -194,7 +194,7 @@ export default function AccountAdmin({ account }) {
               step="0.01"
               placeholder="Amount"
               value={tx.amount}
-              onChange={(e) => setTx({ ...tx, amount: e.target.value })}
+              onChange={(e) => setTx({ ...tx, amount:   e.target.value })}
               required
               className="w-28 rounded-md border border-gray-400 px-3 py-2 text-sm outline-none focus:border-navy"
             />
